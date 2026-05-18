@@ -1,0 +1,17 @@
+# Core
+flask>=2.0
+flask-cors>=4.0
+requests>=2.28
+selenium>=4.15
+webdriver-manager>=4.0
+
+# ML / CV
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=10.0
+pytesseract>=0.3.10
+
+# Utils
+tqdm>=4.65

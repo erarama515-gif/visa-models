@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "use_api": false,
+  "host": "eu.smartproxy.net",
+  "port": 3120,
+  "username": "smart-ay3zwvyjbn4t_area-TR",
+  "password": "ZQ5kAYXikGpkTKhW",
+  "country": "",
+  "city": "",
+  "session_type": "sticky",
+  "session_duration": 30,
+  "rotation": true,
+  "rotation_interval": 300,
+  "raw_username": true,
+  "preflight_check": true
+}
